@@ -1,0 +1,14 @@
+<template>
+    <lightning-card title="Fiber Serviceability">
+        <div class="slds-p-around_medium">
+            <p>Service Address: {address}</p>
+            <lightning-button label="Check Fiber Serviceability" onclick={handleCheck}></lightning-button>
+            <template if:true={serviceabilityResult}>
+                <p>Result: {serviceabilityResult}</p>
+            </template>
+            <template if:true={error}>
+                <p class="slds-text-color_error">{error}</p>
+            </template>
+        </div>
+    </lightning-card>
+</template>

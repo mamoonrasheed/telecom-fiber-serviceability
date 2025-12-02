@@ -1,0 +1,16 @@
+{
+  "servers": {
+    "jira": {
+      "command": "node",
+      "args": ["mcp/jira-mcp-server.js"]
+    },
+    "salesforce": {
+      "command": "node",
+      "args": ["mcp/salesforce-mcp-server.js"]
+    },
+    "git": {
+      "command": "node",
+      "args": ["mcp/git-mcp-server.js"]
+    }
+  }
+}

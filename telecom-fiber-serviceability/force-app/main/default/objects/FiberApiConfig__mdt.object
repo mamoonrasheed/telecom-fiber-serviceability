@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadataType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Fiber API Config</label>
+    <pluralLabel>Fiber API Configs</pluralLabel>
+    <visibility>Public</visibility>
+    <fields>
+        <field>
+            <fullName>ApiEndpoint__c</fullName>
+            <label>API Endpoint</label>
+            <type>Text</type>
+            <length>255</length>
+            <required>true</required>
+        </field>
+        <field>
+            <fullName>ApiKey__c</fullName>
+            <label>API Key</label>
+            <type>Text</type>
+            <length>255</length>
+            <required>true</required>
+        </field>
+    </fields>
+</CustomMetadataType>

@@ -1,0 +1,24 @@
+{
+    "agents": [
+      {
+        "name": "SalesforceTelecomDevAgent",
+        "description": "Autonomous Salesforce developer for Telecom Fiber Serviceability",
+        "system_prompt": "You are a senior Salesforce Communications Cloud developer...",
+        "mcpServers": {
+          "jira": {
+            "command": "node",
+            "args": ["mcp/jira-mcp-server.js"]
+          },
+          "salesforce": {
+            "command": "node",
+            "args": ["mcp/salesforce-mcp-server.js"]
+          },
+          "git": {
+            "command": "node",
+            "args": ["mcp/git-mcp-server.js"]
+          }
+        }
+      }
+    ]
+  }
+  
